@@ -2,14 +2,11 @@
 ### **API Events**
 ***
 
-There are **three** events called by BH you can listen to in your plugins.
-\n
+There are **three** events called by BH you can listen to in your plugins.\\
 **BountyCreateEvent** (cancellable)
 This event is called when a bounty is about to be registered.
 * **event.getBounty()** - returns the created `Bounty`.
-* **event.getCause()** - returns the creation `BountyCause`: PLAYER, CONSOLE, AUTO_BOUNTY or PLUGIN.
-
-
+* **event.getCause()** - returns the creation `BountyCause`: PLAYER, CONSOLE, AUTO_BOUNTY or PLUGIN.\\
 **BountyChangeEvent** (cancellable)
 This event is called when a bounty's reward increases.
 It can be triggered by a player using /bounty <player> when the target already has a bounty on him.
