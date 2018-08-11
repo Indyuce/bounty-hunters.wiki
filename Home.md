@@ -1,1 +1,5 @@
-Welcome to the bounty-hunters wiki!
+***
+### **Welcome to the BountyHunters Wiki!**
+***
+
+Under construction.
