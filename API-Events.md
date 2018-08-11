@@ -3,8 +3,7 @@
 ***
 
 There are **three** events called by BH you can listen to in your plugins.
-
-
+\n
 **BountyCreateEvent** (cancellable)
 This event is called when a bounty is about to be registered.
 * **event.getBounty()** - returns the created `Bounty`.
