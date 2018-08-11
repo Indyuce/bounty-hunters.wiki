@@ -4,7 +4,7 @@
 
 There are **three** events called by BH you can listen to in your plugins.
 
-## **BountyCreateEvent** (cancellable)
+# **BountyCreateEvent** (cancellable)
 This event is called when a bounty is about to be registered.
 * **event.getBounty()** - returns the created `Bounty`.
 * **event.getCause()** - returns the creation `BountyCause`: PLAYER, CONSOLE, AUTO_BOUNTY or PLUGIN.
