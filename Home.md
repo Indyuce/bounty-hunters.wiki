@@ -1,5 +1,5 @@
 ***
-### **Welcome to the BountyHunters Documentation!**
+### **Welcome to the BountyHunters documentation!**
 ***
 
 Open an issue ticket if you need any help!
