@@ -18,4 +18,4 @@ It can be used to set the player's current title, death quote, level, claimed/su
 * `PlayerData.add("claimed-bounties", 10)` - adds 10 claimed bounties
 ## Manipulating the levels
 If you manipulate any value linked to levels (claimed bounties/level), you'll have to use the `PlayerData.updateLevel(Player)` method to make the player earn the latest leveling rewards.\
-The player has to be online for that, this is why this method requires a `Player` and not an `OfflinePlayer`.
+The player has to be online for that since he'll be sent messages of his newest rewards.
