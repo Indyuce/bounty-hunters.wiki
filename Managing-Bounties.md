@@ -1,4 +1,5 @@
-You may use the `BountyManager` class to register/unregister bounties or to simply check existing bounties.
+You may use the `BountyManager` class to register/unregister bounties or to simply check existing bounties.\
+You can access the class instance using `BountyHunters.getBountyManager()`
 ## Creating & registering a bounty
 To create a bounty, you have to use the `Bounty` constructor.\
 `Bounty bounty = new Bounty(creator, target, reward)`
