@@ -6,12 +6,12 @@ To create a bounty, you have to use the `Bounty` constructor.\
 * target - OfflinePlayer
 * reward - Double
 
-To register the bounty, use `bounty.register()`. It'll trigger the **BountyCreateEvent**.\
+To register the bounty, use `Bounty.register()`. It'll trigger the **BountyCreateEvent**.\
 ## Unregistering a bounty
 To unregister a bounty, you need to use `Bounty#unregister()`.
 ## Getting the list of active bounties
 Use `bountyManager.getBounties()` to get a collection of all active bounties.\
-You can translate it to an array list using `new ArrayList<Bounty>(BountyManager#getBounties())`
+You can translate it to an array list using `new ArrayList<Bounty>(BountyManager.getBounties())`
 ## Getting a bounty
-You can use `bountyManager.getBounty(OfflinePlayer)` to get the bounty on a player.\
-You will first have to check if there is any bounty on the player using `bountyManager.hasBounty(OfflinePlayer)` because the `getBounty` method will throw an error if the player does **not** have any bounty on him.
+You can use `BountyManager.getBounty(OfflinePlayer)` to get the bounty on a player.\
+You will first have to check if there is any bounty on the player using `BountyManager.hasBounty(OfflinePlayer)` because the `getBounty` method will throw an error if the player does **not** have any bounty on him.
