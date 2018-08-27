@@ -6,7 +6,7 @@ To create a bounty, you have to use the `Bounty` constructor.\
 * target - OfflinePlayer
 * reward - Double
 
-To register the bounty, use `Bounty.register()`. It'll trigger the **BountyCreateEvent**.\
+To register the bounty, use `Bounty.register()`. It'll trigger the **BountyCreateEvent**.
 ## Unregistering a bounty
 To unregister a bounty, you need to use `Bounty#unregister()`.
 ## Getting the list of active bounties
