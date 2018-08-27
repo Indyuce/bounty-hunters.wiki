@@ -7,7 +7,6 @@ To create a bounty, you have to use the `Bounty` constructor.\
 * reward - Double
 
 To register the bounty, use `bounty.register()`. It'll trigger the **BountyCreateEvent**.\
-You may also use the `BountyManager#registerBounty(bounty)` method to register the bounty, but this will **not** call the BountyCreateEvent event.
 ## Unregistering a bounty
 To unregister a bounty, you can either use `Bounty#unregister()` or `BountyManager#unregisterBounty(Bounty)`.
 ## Getting the list of active bounties
