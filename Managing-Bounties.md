@@ -7,10 +7,10 @@ To create a bounty, you have to use the `Bounty` constructor.\
 * reward - Double
 
 To register the bounty, use `Bounty.register()`. It'll trigger the **BountyCreateEvent**.\
-_Do not use `BountyManager.registerBounty(Bounty)`, this method does *not* trigger the event._
+_Do not use `BountyManager.registerBounty(Bounty)`, this method does **not** trigger the event._
 ## Unregistering a bounty
 To unregister a bounty, you need to use `Bounty#unregister()`.\
-_Do not use `BountyManager.unregisterBounty(Bounty)`, this method does not clear the bounty hunters list._
+_Do not use `BountyManager.unregisterBounty(Bounty)`, this method does **not** clear the bounty hunters list._
 ## Getting the list of active bounties
 Use `BountyManager.getBounties()` to get a collection of all active bounties.\
 You can translate it to an array list using `new ArrayList<Bounty>(BountyManager.getBounties())`
