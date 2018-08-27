@@ -14,4 +14,4 @@ Hunters are stored both in a **list** in every `Bounty` instance, and in an **ma
 \
 \
 \
-Aside from that, restarting your server will reset all the hunters data, which means players will lose their targets (they can always target them again in the bounty list menu).
+Aside from that, restarting your server will reset **all the data about hunters**, which means players will lose their targets (they can always target them again in the bounty list menu).
