@@ -5,8 +5,9 @@ First make sure the player is targeting someone using `HuntManager.isHunting(Off
 ## Setting a player target
 Use the method from the `Bounty` class to add a hunter to a bounty: `Bounty.addHunter(OfflinePlayer)`. If you use `HuntManager.setHunting(OfflinePlayer, OfflinePlayer)`, the bounty hunters list will not be updated.
 ## Clearing a player target
-Use the method from the `Bounty` class to remove a hunter from a bounty: `Bounty.removeHunter(OfflinePlayer)`. If you use `HuntManager.stopHunting(OfflinePlayer)`, the bounty hunters list will not be updated.
+Use the method from the `Bounty` class to remove a hunter from a bounty: `Bounty.removeHunter(OfflinePlayer)`. If you use `HuntManager.stopHunting(OfflinePlayer)`, the bounty hunters list will not be updated.\
+\
 \
 \
 Data about hunters is stored twice in BountyHunters. In order to edit the data at the same time at these two locations, you need to use the methods from the `Bounty` class.\
-Hunters are stored both in a **list** linked to every bounty, and in an **map** in the `HuntManager` class. This allows to instantly return the hunter data when using both `Bounty.getHunters()` and `HuntManager.getHunted(OfflinePlayer)`.
+Hunters are stored both in a **list** in every `Bounty` instance, and in an **map** in the `HuntManager` class. This allows to instantly return the hunter data when using both `Bounty.getHunters()` and `HuntManager.getHunted(OfflinePlayer)`.
