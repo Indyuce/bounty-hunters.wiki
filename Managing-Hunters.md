@@ -10,8 +10,4 @@ Use the method from the `Bounty` class to remove a hunter from a bounty: `Bounty
 \
 \
 Data about hunters is stored twice in BountyHunters. In order to edit the data at the same time at these two locations, you need to use the methods from the `Bounty` class.\
-Hunters are stored both in a **list** in every `Bounty` instance, and in an **map** in the `HuntManager` class. This allows to instantly return the hunter data when using both `Bounty.getHunters()` and `HuntManager.getHunted(OfflinePlayer)`.\
-\
-\
-\
-Aside from that, restarting your server will reset **all the data about hunters**, which means players will lose their targets (they can always target them again in the bounty list menu).
+Hunters are stored both in a **list** in every `Bounty` instance, and in an **map** in the `HuntManager` class. This allows to instantly return the hunter data when using both `Bounty.getHunters()` and `HuntManager.getHunted(OfflinePlayer)`.
