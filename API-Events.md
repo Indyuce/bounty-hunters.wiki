@@ -11,7 +11,7 @@ It can also be triggered by the auto bounty.
 This event is called when a player claims a bounty.
 * **event.getClaimer()** - returns the `Player` who claimed the bounty.
 * **event.getBounty()** - returns the claimed `Bounty`.
-## HunterLevelUpEvent
+## HunterLevelUpEvent (2.1.1)
 Called when a player levels up by claiming a bounty.
 * **event.getPlayer()** - returns the player who leveled up.
 ## HunterTargetEvent (2.1.1)
