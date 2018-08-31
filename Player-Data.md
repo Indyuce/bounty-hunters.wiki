@@ -8,6 +8,8 @@ To access the player data of an online/offline player, use `PlayerData.get(Offli
 `PlayerData.getTitle()` returns the player's formatted title.\
 `PlayerData.getUnlocked()` returns the list of the player's unlocked items.\
 \
+You can also access the player profile item using `PlayerData.getProfileItem()`, the level progress bar using `PlayerData.getProgressBar()` and the number of bounties needed to level up using `PlayerData.getBountiesNeededToLevelUp()`.\
+\
 You may check if the player has a title/quote before getting it using `PlayerData.hasQuote()` and `PlayerData.hasTitle()`
 ## Changing data values
 `PlayerData.setClaimedBounties(Integer)`\
@@ -19,9 +21,6 @@ You may check if the player has a title/quote before getting it using `PlayerDat
 `PlayerData.addLevel(Integer)`\
 `PlayerData.addClaimedBounties(Integer)`\
 `PlayerData.addSuccessfulBounties(Integer)`\
-`PlayerData.addUnlocked(String)` - unlocks an item. Make sure you use the title/quote ID as argument!
+`PlayerData.addUnlocked(String)` unlocks an item. Make sure you use the title/quote ID as argument!
 ## Manipulating the levels
 If you manipulate any value linked to levels (claimed bounties/level), you might want to update his level. When he is online (only online), you may then use `PlayerData.checkForLevelUp(Player)` - use the online `Player` as argument.\
-\
-\
-You can also access the player profile item using `PlayerData.getProfileItem()`, the level progress bar using `PlayerData.getProgressBar()` and the number of bounties needed to level up using `PlayerData.getBountiesNeededToLevelUp()`.
