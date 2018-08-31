@@ -22,5 +22,5 @@ You may check if the player has a title/quote before getting it using `PlayerDat
 `PlayerData.addClaimedBounties(Integer)`\
 `PlayerData.addSuccessfulBounties(Integer)`\
 `PlayerData.addUnlocked(String)` unlocks an item. Make sure you use the title/quote ID as argument!
-## Manipulating the levels
+## Manipulating the player level
 If you manipulate any value linked to the player level (claimed bounties/level), you might want to update his level. When he is online (only online), you may then use `PlayerData.checkForLevelUp(Player)` (use the online `Player` as argument) to let him earn the latest leveling rewards.
