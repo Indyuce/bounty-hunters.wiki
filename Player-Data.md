@@ -15,7 +15,7 @@ You may check if the player has a title/quote before getting it using `PlayerDat
 `PlayerData.setClaimedBounties(Integer)`\
 `PlayerData.setSuccessfulBounties(Integer)`\
 `PlayerData.setTitle(String)` - be careful, you have to use the title ID as argument (the caps name in levels.yml), and not the name itself\
-`PlayerData.setClaimedBounties(String)` - be careful, you have to use the quote ID as argument\
+`PlayerData.setQuote(String)` - be careful, you have to use the quote ID as argument\
 `PlayerData.setLevel(Integer)`
 
 `PlayerData.addLevel(Integer)`\
