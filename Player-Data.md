@@ -1,6 +1,6 @@
 ## Getting the player data
 To access the player data of an online/offline player, use `PlayerData.get(OfflinePlayer)`.
-## Getting data values
+## Getting player data values
 `PlayerData.getClaimedBounties()` returns the player's claimed bounties.\
 `PlayerData.getSuccessfulBounties()` returns the player's successful bounties.\
 `PlayerData.getLevel()` returns the player's level.\
@@ -11,7 +11,7 @@ To access the player data of an online/offline player, use `PlayerData.get(Offli
 You can also access the player profile item using `PlayerData.getProfileItem()`, the level progress bar using `PlayerData.getProgressBar()` and the number of bounties needed to level up using `PlayerData.getBountiesNeededToLevelUp()`.\
 \
 You may check if the player has a title/quote before getting it using `PlayerData.hasQuote()` and `PlayerData.hasTitle()`
-## Changing data values
+## Changing player data values
 `PlayerData.setClaimedBounties(Integer)`\
 `PlayerData.setSuccessfulBounties(Integer)`\
 `PlayerData.setTitle(String)` - be careful, you have to use the title ID as argument (the caps name in levels.yml), and not the name itself\
