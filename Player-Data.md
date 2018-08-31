@@ -12,14 +12,14 @@ You may check if the player has a title/quote before getting it using `PlayerDat
 ## Changing data values
 `PlayerData.setClaimedBounties(Integer)`\
 `PlayerData.setSuccessfulBounties(Integer)`\
-`PlayerData.setTitle(String)` - warning, you have to use the title ID as argument (the caps name in levels.yml), and not the name itself\
-`PlayerData.setClaimedBounties(String)` - warning, you have to use the quote ID as argument\
+`PlayerData.setTitle(String)` - be careful, you have to use the title ID as argument (the caps name in levels.yml), and not the name itself\
+`PlayerData.setClaimedBounties(String)` - be careful, you have to use the quote ID as argument\
 `PlayerData.setLevel(Integer)`
 
 `PlayerData.addLevel(Integer)`\
 `PlayerData.addClaimedBounties(Integer)`\
 `PlayerData.addSuccessfulBounties(Integer)`\
-`PlayerData.addUnlocked(String)` - unlocks an item. Make sure you use the title/quote ID as argument!\
+`PlayerData.addUnlocked(String)` - unlocks an item. Make sure you use the title/quote ID as argument!
 ## Manipulating the levels
 If you manipulate any value linked to levels (claimed bounties/level), you might want to update his level. When he is online (only online), you may then use `PlayerData.checkForLevelUp(Player)` - use the online `Player` as argument.\
 \
