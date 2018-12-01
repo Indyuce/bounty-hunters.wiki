@@ -18,8 +18,7 @@ You can translate it to an array list using `new ArrayList<Bounty>(BountyManager
 ## Getting a bounty
 You can use `BountyManager.getBounty(OfflinePlayer)` to get the bounty on a player.\
 You will first have to check if there is any bounty on the player using `BountyManager.hasBounty(OfflinePlayer)` because the `getBounty` method will throw an error if the player does **not** have any bounty on him.\
-\
-\
+***
 # Managing Hunters
 You may use the `HuntManager` class to check what player each player is hunting.\
 You can access the class instance using `BountyHunters.getHuntManager()`.
