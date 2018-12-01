@@ -1,3 +1,4 @@
+# Player Data
 ## Getting the player data
 To access the player data of an online/offline player, use `PlayerData.get(OfflinePlayer)`.
 ## Getting player data values
@@ -24,3 +25,9 @@ You may check if the player has a title/quote before getting it using `PlayerDat
 `PlayerData.addUnlocked(String)` unlocks an item. Make sure you use the title/quote ID as argument!
 ## Manipulating the player level
 If you manipulate any value linked to the player level (claimed bounties/level), you might want to update his level. When he is online (only online), you may then use `PlayerData.checkForLevelUp(Player)` (use the online `Player` as argument) to let him earn the latest leveling rewards.
+***
+# Inventories
+## Bounty List
+Use `new BountyList(Player, Integer).open()` to open the bounty list inventory for a player at the desired page.
+## Hunter Leaderboard
+Use `new Leaderboard(Player).open()` to open the hunter leaderboard.
