@@ -16,4 +16,6 @@ This menu will also display some of your statistics, like your level, claimed/su
 To make claiming bounties easier, players can start tracking bounty targets using the **Tracking Compass**. This compass can be bought for $1000 (can be edited) in the bounty menu and will stay in the player's inventory. It looks something like that:
 ![](https://i.imgur.com/lFlUHqj.png)\
 \
-This compass will indicate if you are in the same world as your target, and if you are, it will indicate the distance to your target, as well as the direction to follow to find him. Players with the `bountyhunters.untargetable` perm node can't be tracked down by other players except if they have the `bountyhunters.untargetable.bypass` perm node.
+This compass will indicate if you are in the same world as your target, and if you are, it will indicate the distance to your target, as well as the direction to follow to find him. Players with the `bountyhunters.untargetable` perm node can't be tracked down by other players except if they have the `bountyhunters.untargetable.bypass` perm node.\
+\
+You may configure the tracking compass in the main plugin config file. You can disable it and change its price and the format that is used to display the distance number decimals when used by players. Last but not least you can also change the delay players need to wait before targeting a new player. Setting this cooldown to 0 can be dangerous since the alert sent to the player being targeted can spam his chat & headphone if sent multiple times.
