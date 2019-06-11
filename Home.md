@@ -2,8 +2,8 @@
 ### **Welcome to the BountyHunters documentation!**
 ***
 
-Open an issue ticket if you need any help!\
-You can download the resource over SpigotMC: https://www.spigotmc.org/resources/bounty-hunters.40610/
+Open an issue ticket if you need any help! You can download the resource over SpigotMC:\
+https://www.spigotmc.org/resources/bounty-hunters.40610/
 
 Latest builds only support Minecraft **1.13 and higher**. If you are running a Legacy (1.8-1.12) server, you will need to download an older plugin build (available on Spigot). The version you need to use can be seen on the Spigot resource page. This build might not have all the features latest versions have, therefore it is recommended to keep your server up to date!
 
