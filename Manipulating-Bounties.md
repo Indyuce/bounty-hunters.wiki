@@ -5,7 +5,7 @@ You can also do the exact same command even if the player already has a bounty o
 If you have the `bountyhunters.immunity` permission node, players who do not have the `bountyhunters.immunity.bypass` perm node will not be able to set a bounty on you. This feature may be used by admins to prevent other players from setting bounties onto them.\
 \
 The bounty list can be accessed using `/bounties` which will open this GUI:\
-![](https://i.imgur.com/qpzRzH4.png)\
+![](https://i.imgur.com/qpzRzH4.png)
 ## Bounty Menu
 By hovering the different player heads in the GUI, you can see information about all the current bounties. You can see what the current reward is, how many players are currently **tracking** the bounty target. You can also determine by reading the first line, the creator of the bounty, if the bounty was created by a player or if the bounty was generated automatically due to an illegal kill.
 ![](https://i.imgur.com/fB3dmW0.png)\
