@@ -2,7 +2,7 @@
 You can configure BountyHunters to perform commands whenever a player claims a bounty and whenever a player receives an automatic bounty. These commands can be configured in the config.yml config file.\
 ![](https://i.imgur.com/p0gbMv9.png)\
 \
-These commands support placeholders from **PlaceholderAPI**, however you may also use %player% which returns the player/sender (the one who claimed/created/increased the bounty) name or %target% which returns the bounty target.
+These commands support placeholders from **PlaceholderAPI**, however you may also use %player% which returns the player/sender (the one who claimed/created/increased the bounty) name or %target% which returns the bounty target name.
 ## Physical Rewards
 Bounties can also drop physical items when claimed.\
 ![](https://i.imgur.com/FRlIWVb.png)\
