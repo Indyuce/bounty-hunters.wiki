@@ -4,12 +4,6 @@ You can configure BountyHunters to perform commands whenever a player claims a b
 \
 These commands support placeholders from **PlaceholderAPI**, however you may also use %player% which returns the player/sender (the one who claimed/created/increased the bounty) name or %target% which returns the bounty target name.\
 Bounties can be placed either by players, or by the console (or by the auto bounty). Different sets of commands can be performed when the bounty creation/increase reason isn't the same.
-## Physical Rewards
-Bounties can also drop physical items when claimed.\
-![](https://i.imgur.com/FRlIWVb.png)\
-You can fully disable that feature by toggling off the `enabled` option. You can add as many lines as you want. You need to specify each time the item material, amount and durability using this specific format: `<material>: <amount> <durability>`.\
-\
-Material IDs can be found here in the spigot javadocs (watch out, these are for 1.13 only): https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html **(You don't need to specify the item durability in 1.13)**
 ## Head Drop
 When claiming a bounty, the head of the bounty target may drop. You can configure this feature in the main config file.\
 ![](https://i.imgur.com/t1JF1kd.png)\
