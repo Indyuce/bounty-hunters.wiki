@@ -2,7 +2,7 @@
 You can configure BountyHunters to perform commands whenever a player claims a bounty and whenever a player receives an automatic bounty. These commands can be configured in the config.yml config file.\
 ![](https://i.imgur.com/p0gbMv9.png)\
 \
-These commands support placeholders from **PlaceholderAPI**. Since these placeholders sometimes require a player to retrieve data from, you can define what player the plugin will get the data from. The commands in the `killer` list will retrieve placeholders from PAPI using the player who claimed the bounty, and the commands from the `target` list will retrieve the placeholders using the player that was actually killed (aka the bounty target).\
+These commands support placeholders from **PlaceholderAPI**.\
 There are also two default placeholders if you do not have PlaceholderAPI installed: `%killer%` which returns the killer's name and `%target%` which returns the bounty target's name.
 ## Physical Rewards
 Bounties can also drop physical items when claimed.\
