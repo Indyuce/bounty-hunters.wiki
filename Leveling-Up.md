@@ -49,3 +49,5 @@ bounties-per-level: 5
 ```
 
 The `bounty-per-level` option corresponds to the amount of bounties players must claim in order to level up. The `commands` section lets you setup commands which will be performed by the console whenever a player levels up. These commands support PlaceholderAPI placeholders. The `money` section lets you configure the money earned by hunters when leveling up.
+##Screenshot
+![](https://i.imgur.com/CMqwX3Z.png)
