@@ -5,7 +5,7 @@
 * [Leveling Up](https://github.com/Indyuce/bounty-hunters/wiki/Leveling-Up)
 
 ## Config
-* [Bounty Effects](https://github.com/Indyuce/bounty-hunters/wiki/Bounty-Effects)
+* [Extra Options](https://github.com/Indyuce/bounty-hunters/wiki/Bounty-Effects)
 * [Manipulating Bounties](https://github.com/Indyuce/bounty-hunters/wiki/Manipulating-Bounties)
 * [PAPI Placeholders](https://github.com/Indyuce/bounty-hunters/wiki/Placeholders)
 
