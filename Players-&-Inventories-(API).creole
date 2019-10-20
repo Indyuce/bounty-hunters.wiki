@@ -13,7 +13,7 @@ Since 2.3, player data is now mapped inside a {{{PlayerDataManager}}} instance t
 You can also access the player profile item using {{{data.getProfileItem()}}} (be careful, that skull item does **not **have any skull texture), the level progress bar using {{{data.getProgressBar()}}} and the number of bounties needed to level up using {{{data.getBountiesNeededToLevelUp()}}}.
 
 You may check if the player has a title/quote before getting it using {{{data.hasQuote()}}} and {{{data.hasTitle()}}}
-== Other Methods
+== Extra Methods
 | data.addLevel(int) |
 | data.addClaimedBounties(int) |
 | data.addSuccessfulBounties(int) |
