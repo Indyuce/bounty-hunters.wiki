@@ -24,6 +24,6 @@ If you manipulate any value linked to the player level (claimed bounties/level),
 
 Keep in mind the //PlayerData //instance does **NOT** store what items (quotes/titles) the player unlocked. These are recalculated every time the player is prompted the item list. You may check if a player has unlocked an item using {{{hasUnlocked(LevelUpItem)}}} where //LevelUpItem// is an abstract class which //Quote// and //Title// both extend.
 
-== Inventorie
+== Plugin Inventories
 Use {{{new BountyList(Player, int).open()}}} to open the bounty list inventory for a player at the desired page.
 Use {{{new Leaderboard(Player).open()}}} to open the hunter leaderboard.
