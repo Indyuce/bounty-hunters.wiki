@@ -1,5 +1,5 @@
 == Obtaining player data
-Since 2.3, player data is now mapped inside a `PlayerDataManager` instance that you can access using `BountyHunters.getInstance().getPlayerDataManager()`. Using the right method you can retrieve the corresponding `PlayerData` instance.
+Since 2.3, player data is now mapped inside a {{{PlayerDataManager}}} instance that you can access using {{{BountyHunters.getInstance().getPlayerDataManager()}}}. Using the right method you can retrieve the corresponding {{{PlayerData}}} instance.
 == Methods
 | **Getter** | **Setter** | **Description** |
 | getLevel() | setLevel(int) | The hunter's level. |
