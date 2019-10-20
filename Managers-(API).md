@@ -27,5 +27,4 @@ Use the method from the `Bounty` class to add a hunter to a bounty: `bounty.addH
 Use the method from the `Bounty` class to remove a hunter from a bounty: `bounty.removeHunter(OfflinePlayer)`. If you use `huntManager.stopHunting(OfflinePlayer)`, the bounty hunters list will not be updated.\
 \
 \
-Data about hunters is stored twice in BountyHunters. If you don't use the methods from the `Bounty` class, you'll most likely only update one part of the data stored in BH, so make sure you use the methods from that class.\
-Overall, the `HuntManager` class should be used for getters and the `Bounty` class for adders and setters.
+Hunting data into two separate locations in BountyHunters. If you don't use the methods from the `Bounty` class, you'll most likely only update one part of the data stored in BH, so make sure you use the methods from that class. Overall, the `HuntManager` class should be used for getters and the `Bounty` class for setters.
