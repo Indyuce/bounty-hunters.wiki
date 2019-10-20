@@ -1,5 +1,8 @@
 ![](https://i.imgur.com/22kLFdn.png)
 
+* [[Commands]]
+* [[Permissions]]
+
 ## Gameplay
 * [Automatic Bounties](https://github.com/Indyuce/bounty-hunters/wiki/Automatic-Bounties)
 * [Leveling Up](https://github.com/Indyuce/bounty-hunters/wiki/Leveling-Up)
