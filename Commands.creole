@@ -1,13 +1,11 @@
-== Player Commands
 | Usage | Description |
+| **PLAYER COMMANDS**||
 | /addbounty <player> <amount> | Creates a bounty/adds money to current bounty. |
 | /bounties | Displays current bounties. |
 | /hunterlb | Displays the bounty hunter leaderboard. |
 | /bounties titles | Displays owned titles. |
 | /bounties quotes | Displays owned death quotes. |
-
-== Admin Commands
-| Usage | Description |
+| **ADMIN COMMANDS** ||
 | /bounties help | Displays the help page. |
 | /bounties remove <player> | Removes a bounty on a player. |
 | /bounties reload | Reloads the plugin config files. |
