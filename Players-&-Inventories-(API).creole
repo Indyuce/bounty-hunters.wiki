@@ -10,16 +10,10 @@ Since 2.3, player data is now mapped inside a `PlayerDataManager` instance that 
 | getIllegalKills() | setIllegalKills(int) | Amount of illegal kills he performed. |
 | getIllegalKillStreak() | setIllegalKillStreak(int) | Amount of illegal kills made since last respawn. |
 
-You can also access the player profile item using `data.getProfileItem()`, the level progress bar using `data.getProgressBar()` and the number of bounties needed to level up using `data.getBountiesNeededToLevelUp()`.\
+You can also access the player profile item using {{{data.getProfileItem()}}} (be careful, that skull item does **not **have any skull texture), the level progress bar using {{{data.getProgressBar()}}} and the number of bounties needed to level up using {{{data.getBountiesNeededToLevelUp()}}}.
 
-You may check if the player has a title/quote before getting it using `data.hasQuote()` and `data.hasTitle()`
-== Setters
-`data.setClaimedBounties(Integer)`\
-`data.setSuccessfulBounties(Integer)`\
-`data.setTitle(Title)` - be careful, you have to use the title ID as argument (the caps name in levels.yml), and not the name itself\
-`data.setQuote(Quote)` - you may retrieve the `Quote` instance using \
-`data.setLevel(Integer)`
-
+You may check if the player has a title/quote before getting it using {{{data.hasQuote()}}} and {{{data.hasTitle()}}}
+== Other Methods
 `data.addLevel(Integer)`\
 `data.addClaimedBounties(Integer)`\
 `data.addSuccessfulBounties(Integer)`\
