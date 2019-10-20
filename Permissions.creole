@@ -1,0 +1,15 @@
+| Format | Description |
+| **PLAYER PERMISSIONS**||
+| bountyhunters.list | Grants access to /bounties. |
+| bountyhunters.add | Permission to create or increase a bounty. |
+| bountyhunters.claim | Permission to **claim a bounty**. |
+| bountyhunters.leaderboard | Access to the bounty hunter leaderboard GUI. |
+| bountyhunters.title | Gives access to hunter titles. |
+| bountyhunters.quote | Gives access to death quotes. |
+| **ADMIN PERMISSIONS**||
+| bountyhunters.admin | Access to admin commands. |
+| bountyhunters.update-notify | Be notified when joining the server when a new update is available. |
+| bountyhunters.immunity | **No player shall place a bounty on you.** |
+| bountyhunters.immunity.bypass | Bypass previous bounty immunity. |
+| bountyhunters.untargetable | No player shall target you. |
+| bountyhunters.untargetable.bypass | Bypass previous target immunity. |
