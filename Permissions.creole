@@ -3,6 +3,7 @@
 | bountyhunters.list | Grants access to /bounties. |
 | bountyhunters.add | Permission to create or increase a bounty. |
 | bountyhunters.claim | Permission to **claim a bounty**. |
+| bountyhunters.remove | Lets you remove your own bounties. |
 | bountyhunters.leaderboard | Access to the bounty hunter leaderboard GUI. |
 | bountyhunters.title | Gives access to hunter titles. |
 | bountyhunters.quote | Gives access to death quotes. |
