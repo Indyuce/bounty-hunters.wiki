@@ -1,13 +1,12 @@
 # Player Data
 ## Getting the player data
-To access the player data of an online/offline player, use `PlayerData.get(OfflinePlayer)`.
+Since 2.3, player data is now mapped inside a `PlayerDataManager` instance that you can access using `BountyHunters.getInstance().getPlayerDataManager()`.
 ## Getting player data values
 `daa.getClaimedBounties()` returns the player's claimed bounties.\
 `data.getSuccessfulBounties()` returns the player's successful bounties.\
 `data.getLevel()` returns the player's level.\
 `data.getQuote()` returns the player's formatted death quote.\
 `data.getTitle()` returns the player's formatted title.\
-`data.getUnlocked()` returns the list of the player's unlocked items.\
 \
 You can also access the player profile item using `data.getProfileItem()`, the level progress bar using `data.getProgressBar()` and the number of bounties needed to level up using `data.getBountiesNeededToLevelUp()`.\
 \
@@ -15,8 +14,8 @@ You may check if the player has a title/quote before getting it using `data.hasQ
 ## Changing player data values
 `data.setClaimedBounties(Integer)`\
 `data.setSuccessfulBounties(Integer)`\
-`data.setTitle(String)` - be careful, you have to use the title ID as argument (the caps name in levels.yml), and not the name itself\
-`data.setQuote(String)` - be careful, you have to use the quote ID as argument\
+`data.setTitle(Title)` - be careful, you have to use the title ID as argument (the caps name in levels.yml), and not the name itself\
+`data.setQuote(Quote)` - you may retrieve the `Quote` instance using \
 `data.setLevel(Integer)`
 
 `data.addLevel(Integer)`\
