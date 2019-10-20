@@ -10,4 +10,4 @@
 | /bounties remove <player> | Removes a bounty on a player. |
 | /bounties reload | Reloads the plugin config files. |
 
-When performing `/addbounty` as an admin, you may add {{{-bmm}}} at the end of your syntax to entirely bypass the minimum/maximum bounty reward limit. You may also use {{{-nt}}} to entirely negate the bounty tax.
+When performing {{{/addbounty}}} as an admin, you may add {{{-bmm}}} at the end of your syntax to entirely bypass the minimum/maximum bounty reward limit. You may also use {{{-nt}}} to entirely negate the bounty tax.
