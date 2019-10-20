@@ -14,15 +14,17 @@ You can also access the player profile item using {{{data.getProfileItem()}}} (b
 
 You may check if the player has a title/quote before getting it using {{{data.hasQuote()}}} and {{{data.hasTitle()}}}
 == Other Methods
-`data.addLevel(Integer)`\
-`data.addClaimedBounties(Integer)`\
-`data.addSuccessfulBounties(Integer)`\
-`data.addUnlocked(String)` unlocks an item. Make sure you use the title/quote ID as argument!
-## Manipulating the player level
-If you manipulate any value linked to the player level (claimed bounties/level), you might want to update his level. When he is online (only online), you may then use `data.checkForLevelUp(Player)` (use the online `Player` as argument) to let him earn the latest leveling rewards.
-***
-# Inventories
-## Bounty List
-Use `new BountyList(Player, Integer).open()` to open the bounty list inventory for a player at the desired page.
-## Hunter Leaderboard
-Use `new Leaderboard(Player).open()` to open the hunter leaderboard.
+| data.addLevel(int) |
+| data.addClaimedBounties(int) |
+| data.addSuccessfulBounties(int) |
+| data.addKil(int) |
+| data.addSuccessfulBounties(int) |
+
+== Manipulating the player level
+If you manipulate any value linked to the player level (claimed bounties/level), you might want to update his level. When he is online (only online), you may then use {{{data.refreshLevel(Player)}}} (use the online {{{Player}}} as argument) to let him earn the latest leveling rewards.
+
+Keep in mind the //PlayerData //instance does **NOT** store what items (quotes/titles) the player unlocked. These are recalculated every time the player is prompted the item list.
+
+== Inventories
+Use {{{new BountyList(Player, int).open()}}} to open the bounty list inventory for a player at the desired page.
+Use {{{new Leaderboard(Player).open()}}} to open the hunter leaderboard.
