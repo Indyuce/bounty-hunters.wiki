@@ -11,6 +11,7 @@
 ## Config & Admin tools
 * [Extra Options](https://github.com/Indyuce/bounty-hunters/wiki/Bounty-Effects)
 * [PAPI Placeholders](https://github.com/Indyuce/bounty-hunters/wiki/Placeholders)
+* [[Admin tools]]
 ## API
 * [Player Data](https://github.com/Indyuce/bounty-hunters/wiki/Players-&-Inventories-(API))
 * [Bounty Management](https://github.com/Indyuce/bounty-hunters/wiki/Managers-(API))
