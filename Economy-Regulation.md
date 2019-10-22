@@ -29,7 +29,7 @@ There are two types of cooldown you can setup to prevent your players from spamm
 # In seconds.
 bounty-set-restriction: 120
 ```
-You can also choose the amount of time players need to wait before targeting again another player using the bounty menu.
+You can also choose the amount of time players need to wait before targeting again another player using the bounty menu. First of all, you can choose the amount of time players need to wait before either creating a bounty or adding extra money to a player's bounty.
 ```
 # Player tracking lets player use a tracking compass to hunt
 # down their bounty target. On the one hand, it gives an
