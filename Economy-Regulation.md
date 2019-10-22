@@ -12,3 +12,12 @@ bounty-tax:
     # initial amount when taking into account bounty creation tax
     bounty-removal: 17.8
 ```
+
+## Minimum/maximum rewards
+Using this config option, you can decide the minimum and maximum amount of money a player can add to a bounty.
+```
+# Min and max bounty rewards.
+# Set max to 0 to remove the max restriction.
+min-reward: 0
+max-reward: 0
+```
