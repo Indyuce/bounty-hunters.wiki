@@ -1,0 +1,2 @@
+## Bounty Editor
+This GUI can be used to edit a current bounty. It can be used to visualize both the players who put money into that bounty and the portion of the bounty that is due to [[auto-bounties|Automatic Bounties]]. Use `/bounties edit <player>` to open up that edition GUI.
