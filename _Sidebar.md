@@ -6,7 +6,7 @@
 ## Gameplay
 * [Automatic Bounties](https://github.com/Indyuce/bounty-hunters/wiki/Automatic-Bounties)
 * [Leveling Up](https://github.com/Indyuce/bounty-hunters/wiki/Leveling-Up)
-* [[Economy Regulation]]
+* [[Economy options]]
 ## Config
 * [Extra Options](https://github.com/Indyuce/bounty-hunters/wiki/Bounty-Effects)
 * [Manipulating Bounties](https://github.com/Indyuce/bounty-hunters/wiki/Manipulating-Bounties)
