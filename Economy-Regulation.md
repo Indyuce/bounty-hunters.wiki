@@ -13,11 +13,30 @@ bounty-tax:
     bounty-removal: 17.8
 ```
 
-## Minimum/maximum rewards
+## Minimum/maximum reward
 Using this config option, you can decide the minimum and maximum amount of money a player can add to a bounty.
 ```
 # Min and max bounty rewards.
 # Set max to 0 to remove the max restriction.
 min-reward: 0
 max-reward: 0
+```
+
+## Cooldowns
+There are two types of cooldown you can setup to prevent your players from spamming the chat. 
+```
+# Time players have to wait to do /bounty twice.
+# In seconds.
+bounty-set-restriction: 120
+```
+You can also choose the amount of time players need to wait before targeting again another player using the bounty menu.
+```
+# Player tracking lets player use a tracking compass to hunt
+# down their bounty target. On the one hand, it gives an
+# advantage to the hunters because they can find the player, but
+# it also lets the target know how many players are tracking him.
+player-tracking:
+    ...
+    # Cooldowns players need to wait before tracking a player.
+    cooldown: 240
 ```
