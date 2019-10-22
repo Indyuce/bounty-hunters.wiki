@@ -8,7 +8,7 @@
 * [Automatic Bounties](https://github.com/Indyuce/bounty-hunters/wiki/Automatic-Bounties)
 * [Leveling Up](https://github.com/Indyuce/bounty-hunters/wiki/Leveling-Up)
 * [[Economy options]]
-## Config
+## Config & Admin tools
 * [Extra Options](https://github.com/Indyuce/bounty-hunters/wiki/Bounty-Effects)
 * [PAPI Placeholders](https://github.com/Indyuce/bounty-hunters/wiki/Placeholders)
 ## API
