@@ -4,12 +4,12 @@
 * [[Commands]]
 * [[Permissions]]
 ## Gameplay
+* [[Manipulating Bounties]]
 * [Automatic Bounties](https://github.com/Indyuce/bounty-hunters/wiki/Automatic-Bounties)
 * [Leveling Up](https://github.com/Indyuce/bounty-hunters/wiki/Leveling-Up)
 * [[Economy options]]
 ## Config
 * [Extra Options](https://github.com/Indyuce/bounty-hunters/wiki/Bounty-Effects)
-* [Manipulating Bounties](https://github.com/Indyuce/bounty-hunters/wiki/Manipulating-Bounties)
 * [PAPI Placeholders](https://github.com/Indyuce/bounty-hunters/wiki/Placeholders)
 ## API
 * [Player Data](https://github.com/Indyuce/bounty-hunters/wiki/Players-&-Inventories-(API))
