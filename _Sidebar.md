@@ -9,7 +9,7 @@
 * [Leveling Up](https://github.com/Indyuce/bounty-hunters/wiki/Leveling-Up)
 * [[Economy options]]
 ## Config & Admin tools
-* [Commands & Head Drops](https://github.com/Indyuce/bounty-hunters/wiki/Bounty-Effects)
+* [Commands & Head Drops](https://github.com/Indyuce/bounty-hunters/wiki/Extra-Bounty-Options)
 * [PAPI Placeholders](https://github.com/Indyuce/bounty-hunters/wiki/Placeholders)
 * [[Admin tools]]
 ## API
