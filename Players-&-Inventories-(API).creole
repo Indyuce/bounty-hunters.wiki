@@ -9,6 +9,7 @@ Since 2.3, player data is now mapped inside a {{{PlayerDataManager}}} instance t
 | getQuote() | setQuote(Quote) | The current player's death quote. |
 | getIllegalKills() | setIllegalKills(int) | Amount of illegal kills he performed. |
 | getIllegalKillStreak() | setIllegalKillStreak(int) | Amount of illegal kills made since last respawn. |
+| getRedeemableHeads() | add/remove...(UUID) | UUIDs of players whose heads the player may redeem. |
 
 You can also access the player profile item using {{{data.getProfileItem()}}} (be careful, that skull item does **not **have any skull texture), the level progress bar using {{{data.getProgressBar()}}} and the number of bounties needed to level up using {{{data.getBountiesNeededToLevelUp()}}}.
 
