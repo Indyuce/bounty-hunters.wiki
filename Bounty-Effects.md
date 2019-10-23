@@ -6,9 +6,8 @@ These commands support placeholders from **PlaceholderAPI**, however you may als
 Bounties can be placed either by players, or by the console (or by the auto bounty). Different sets of commands can be performed when the bounty creation/increase reason isn't the same.
 
 ## Head Drops
-When claiming a bounty, the head of the bounty target may drop. You can configure this feature in the main config file. You may also choose the chance for a player head to drop whenever a bounty is claimed.
+When claiming a bounty, the head of the bounty target may drop. You can configure this feature in the main config file. You may also choose the chance for a player head to drop whenever a bounty is claimed.\
 ![](https://i.imgur.com/uGmpeKU.png)
 
-Notice there are two different options there. The first one is to make one head drop on the floor whenever the bounty target is killed.
-
-The //creator// option can be used to **give a player head to the bounty creator**. If the bounty creator is offline, or else if his inventory is full the moment the bounty is claimed, the head is saved and can be redeemed for free using ///redeembountyheads// whenever he wants. He will receive the player head instantly in his inventory if he has one free slot.
+Notice there are two different options there. The first one is to make one head drop on the floor whenever the bounty target is killed.\
+The _creator_ option can be used to **give a player head to the bounty creator**. If the bounty creator is offline, or else if his inventory is full the moment the bounty is claimed, the head is saved and can be redeemed for free using _/redeembountyheads_ whenever he wants. He will receive the player head instantly in his inventory if he has one free slot.
