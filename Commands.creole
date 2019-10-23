@@ -5,6 +5,7 @@
 | /hunterlb | Displays the bounty hunter leaderboard. |
 | /bounties titles | Displays owned titles. |
 | /bounties quotes | Displays owned death quotes. |
+| /redeembountyheads | Redeem heads from your victims. |
 | **ADMIN COMMANDS** ||
 | /bounties help | Displays the help page. |
 | /bounties remove <player> | Removes a bounty on a player. |
