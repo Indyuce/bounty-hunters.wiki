@@ -7,6 +7,7 @@
 | bountyhunters.leaderboard | Access to the bounty hunter leaderboard GUI. |
 | bountyhunters.title | Gives access to hunter titles. |
 | bountyhunters.quote | Gives access to death quotes. |
+| bountyhunters.redeem-heads | Gives access to /redeembountyheads. |
 | **ADMIN PERMISSIONS**||
 | bountyhunters.admin | Access to admin commands. |
 | bountyhunters.update-notify | Be notified when joining the server when a new update is available. |
