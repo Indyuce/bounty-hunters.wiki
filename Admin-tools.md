@@ -4,4 +4,4 @@ This GUI can be used to edit a current bounty. It can be used to visualize both 
 
 "Contributors" are all the players who put extra money in that bounty. Using that menu you may change how much money every player has added. Editing this value is done via chat input (everything is explaining in-game when using the GUI).
 
-Coupled with bounty logs, this menu lets you entirelly manipulate current bounties on your server.
+Coupled with bounty logs, this menu lets you completely manipulate current bounties on your server.
