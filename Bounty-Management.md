@@ -1,4 +1,3 @@
-# Managing Bounties
 You may use the `BountyManager` class to register/unregister bounties or to simply check existing bounties. You can access the class instance using`BountyHunters.getInstance().getBountyManager()`
 ## Creating & registering a bounty
 To create a bounty, you have to use the `Bounty` constructor.\
@@ -16,15 +15,3 @@ Use `bountyManager.getBounties()` to get a collection of all active bounties. Bo
 You can use `bountyManager.getBounty(OfflinePlayer)` to get the bounty on a player.\
 You will first have to check if there is any bounty on the player using `bountyManager.hasBounty(OfflinePlayer)` as the `getBounty(OfflinePlayer)` method will throw a NPE error if the player does **not** have any bounty on him.
 ***
-# Managing Hunters
-You may use the `HuntManager` class to check what player each player is hunting.\
-You can access the class instance using `BountyHunters.getInstance().getHuntManager()`.
-## Checking a player's target
-First make sure the player is targeting someone using `huntManager.isHunting(OfflinePlayer)` which returns true if the player targets someone. You can then use `huntManager.getData(OfflinePlayer)` which returns the player's tracking data. This class instance is used to store the hunted player and to display the bounty compass particles.
-## Setting a player's target
-Use the method from the `Bounty` class to add a hunter to a bounty: `bounty.addHunter(OfflinePlayer)`. If you use `huntManager.setHunting(OfflinePlayer, OfflinePlayer)`, the bounty hunters list will not be updated and this will cause some glitches.
-## Clearing a player's target
-Use the method from the `Bounty` class to remove a hunter from a bounty: `bounty.removeHunter(OfflinePlayer)`. If you use `huntManager.stopHunting(OfflinePlayer)`, the bounty hunters list will not be updated.\
-\
-\
-Hunting data into two separate locations in BountyHunters. If you don't use the methods from the `Bounty` class, you'll most likely only update one part of the data stored in BH, so make sure you use the methods from that class. Overall, the `HuntManager` class should be used for getters and the `Bounty` class for setters.
