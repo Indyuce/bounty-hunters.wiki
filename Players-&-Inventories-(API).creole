@@ -15,10 +15,17 @@ You can also access the player profile item using {{{data.getProfileItem()}}} (b
 
 You may check if the player has a title/quote before getting it using {{{data.hasQuote()}}} and {{{data.hasTitle()}}}
 == Extra Methods
-| data.addLevel(int) |
-| data.addClaimedBounties(int) |
-| data.addSuccessfulBounties(int) |
-| data.addKillStreak(int) |
+| Method | Usage |
+| addLevels(int) | Give extra levels to the player with no level up message |
+| addClaimedBounties(int) | Give extra claimed bounties |
+| addSuccessfulBounties(int) | --- |
+| addIllegalKills(int) | Add kills to the illegal kill streak & total counter |
+| hasUnlocked(LevelUpItem) | Checks if a player has unlocked an item |
+
+== Player Hunting
+| setHunting(Bounty) | Forces the player to hunt a player |
+| isHunting() | True if the player is on a hunt |
+| stopHunting() | Quits player hunting |
 
 == Manipulating the player level
 If you manipulate any value linked to the player level (claimed bounties/level), you might want to update his level. When he is online (only online), you may then use {{{data.refreshLevel(Player)}}} (use the online {{{Player}}} as argument) to let him earn the latest leveling rewards.
