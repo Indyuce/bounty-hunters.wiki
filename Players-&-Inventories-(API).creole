@@ -15,7 +15,7 @@ You can also access the player profile item using {{{data.getProfileItem()}}} (b
 
 You may check if the player has a title/quote before getting it using {{{data.hasQuote()}}} and {{{data.hasTitle()}}}
 == Extra Methods
-| Method | Usage |
+| **Method** | **Usage** |
 | addLevels(int) | Give extra levels to the player with no level up message |
 | addClaimedBounties(int) | Give extra claimed bounties |
 | addSuccessfulBounties(int) | --- |
@@ -23,6 +23,7 @@ You may check if the player has a title/quote before getting it using {{{data.ha
 | hasUnlocked(LevelUpItem) | Checks if a player has unlocked an item |
 
 == Player Hunting
+| **Method** | **Usage** |
 | setHunting(Bounty) | Forces the player to hunt a player |
 | isHunting() | True if the player is on a hunt |
 | stopHunting() | Quits player hunting |
