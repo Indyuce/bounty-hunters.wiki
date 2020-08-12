@@ -14,5 +14,5 @@
 * [[Admin tools]]
 ## API
 * [Player Data](https://github.com/Indyuce/bounty-hunters/wiki/Players-&-Inventories-(API))
-* [Bounty Management](https://github.com/Indyuce/bounty-hunters/wiki/Managers-(API))
+* [[Bounty Management]]
 * [Events](https://github.com/Indyuce/bounty-hunters/wiki/Events-(API))
