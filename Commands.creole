@@ -4,7 +4,7 @@
 | /bounties | Displays current bounties. |
 | /hunterlb | Displays the bounty hunter leaderboard. |
 | /bounties titles | Displays owned titles. |
-| /bounties quotes | Displays owned death quotes. |
+| /bounties animations | Displays owned bounty animations. |
 | /redeembountyheads | Redeem heads from your victims. |
 | **ADMIN COMMANDS** ||
 | /bounties help | Displays the help page. |
