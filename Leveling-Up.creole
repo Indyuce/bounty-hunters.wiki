@@ -50,8 +50,8 @@ reward:
             unlock: 20
             effect: METEOR
 ```
-In order to setup a bounty animation, you will have to specify the death quote (which is the {{{format}}} section), the level at which it will be unlocked, and the particle effect which must be one element of the following list.
-
+In order to setup a bounty animation, you will have to specify the death quote (which is the {{{format}}} section), the level at which it will be unlocked, and the particle effect which must be one element of the following list.\\
+\\
 | Particle Effect | Description |
 | TOTEM | Summons two interwoven bright jets of particles |
 | FLAME_VORTEX | Summons two interwoven flame jets |
@@ -82,5 +82,6 @@ In order to setup a bounty animation, you will have to specify the death quote (
 bounties-per-level: 5
 ```
 
-The {{{bounty-per-level}}} option corresponds to the amount of bounties players must claim in order to level up. The {{{commands}}} section lets you setup commands which will be performed by the console whenever a player levels up. These commands support PlaceholderAPI placeholders. The {{{money}}} section lets you configure the money earned by hunters when leveling up.\
-![](https://i.imgur.com/CMqwX3Z.png)
+The {{{bounty-per-level}}} option corresponds to the amount of bounties players must claim in order to level up. The {{{commands}}} section lets you setup commands which will be performed by the console whenever a player levels up. These commands support PlaceholderAPI placeholders. The {{{money}}} section lets you configure the money earned by hunters when leveling up.\\
+\\
+{{https://i.imgur.com/CMqwX3Z.png}}
