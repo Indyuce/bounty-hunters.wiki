@@ -48,21 +48,6 @@ reward:
             format: 'You can''t see me!!'
             unlock: 20
             effect: METEOR
-  
-    # Commands sent when leveling up.
-    commands:
-        '1':
-        - "say {player} reached level 1!"
-        
-    # Currency earned when leveling up.
-    # Cash earned = <base> + ( <per-level> * <player level> )
-    money:
-        base: 50
-        per-level: 6
-        
-# Bounties players need to claim to level up.
-bounties-per-level: 5
-
 ```
 This is most of the default levels.yml config file. Using the `reward` section, you can configure and add as many leveling items (death quotes/titles) as you'd like. One section corresponds to one leveling item. In order to setup a death quote/title, you need to specify the format (how it looks like in game) and the level at which players can unlock this item. Every leveling item has an ID (which corresponds to the config section name) which is only used internally, so it could be anything. Just make sure two items do not have the same ID, otherwise they will conflict with each other.
 
