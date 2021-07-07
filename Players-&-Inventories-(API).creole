@@ -2,11 +2,11 @@
 Since 2.3, player data is now mapped inside a {{{PlayerDataManager}}} instance that you can access using {{{BountyHunters.getInstance().getPlayerDataManager()}}}. Using the right method you can retrieve the corresponding {{{PlayerData}}} instance.
 == Methods
 | **Getter** | **Setter** | **Description** |
-| getLevel() | setLevel(int) | The hunter's level. |
+| getLevel() | setLevel(int) | The hunter's [[level|Leveling Up]]. |
 | getClaimedBounties() | setClaimed..(int) | How many bounties the player claimed. |
 | getSuccessfulBounties() | setSuccessful(int) | How many successful bounties the player created. |
-| getTitle() | setTitle(Title) | The current player's title. |
-| getQuote() | setQuote(Quote) | The current player's death quote. |
+| getTitle() | setTitle(Title) | The player's [[current title|Leveling Up]]. |
+| getAnimation() | setAnimation(Quote) | The player's current [[bounty animation|Leveling Up]]. |
 | getIllegalKills() | setIllegalKills(int) | Amount of illegal kills he performed. |
 | getIllegalKillStreak() | setIllegalKillStreak(int) | Amount of illegal kills made since last respawn. |
 | getRedeemableHeads() | add/remove...(UUID) | UUIDs of players whose heads the player may redeem. |
